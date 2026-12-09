@@ -1,0 +1,12 @@
+.btn {
+    background: #ff4400;
+    color: #fff;
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+    padding: 10px 30px;
+    border-radius: 6px;
+    border: 0;
+    font-weight: bold;
+    box-shadow: #c7670c 5px 6px 9px 3px;
+}

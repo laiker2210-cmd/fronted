@@ -1,0 +1,12 @@
+.content img{
+    width: 200px;
+    height: 200px;
+}
+
+.content{
+    margin: 50px auto;
+    margin-bottom: 50px;
+    border: 2px solid aqua;
+    padding: 20px;
+    width: 600px;
+}

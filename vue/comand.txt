@@ -1,0 +1,9 @@
+npm install -g @vue/cli - установка vue
+
+vue --version - проверка версии
+
+vue create . - если в папке
+
+vue create название - без папки дает название проекта
+
+npm run serve - открыть проект
